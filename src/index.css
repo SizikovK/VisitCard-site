@@ -1,33 +1,32 @@
 @font-face { font-family: 'Golos Text'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/golos-regular.ttf') format('truetype'); }
 @font-face { font-family: 'Golos Text'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/golos-medium.ttf') format('truetype'); }
 @font-face { font-family: 'Golos Text'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/golos-semibold.ttf') format('truetype'); }
-@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/oswald-regular.ttf') format('truetype'); }
-
 :root {
   font-family: 'Golos Text', Arial, sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  color: #242633;
-  background: #f5f5f3;
-  --ink: #242633;
-  --muted: #626371;
-  --accent: #66538c;
-  --line: #d7d7de;
-  --lavender: #ddd9ec;
-  --dark: #282b3b;
-  --display: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+  color: #172d4b;
+  background: #f0f3f6;
+  --ink: #172d4b;
+  --muted: #58687b;
+  --blue: #1744c4;
+  --ice: #c5e8ff;
+  --coral: #ffb39c;
+  --line: #ced7e0;
+  --serif: Georgia, 'Times New Roman', serif;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 30px; }
+html { scroll-behavior: smooth; scroll-padding-top: 25px; }
 body { margin: 0; min-width: 320px; }
-a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 5px; }
-button { font: inherit; cursor: pointer; }
+a { color: inherit; text-underline-offset: 5px; }
+button, input { font: inherit; }
+button { cursor: pointer; }
 a, button { -webkit-tap-highlight-color: transparent; }
-a:focus-visible, button:focus-visible { outline: 3px solid #8171ad; outline-offset: 5px; }
+a:focus-visible, button:focus-visible, input:focus-visible, [tabindex='0']:focus-visible { outline: 3px solid #df805f; outline-offset: 5px; }
 h1, h2, h3, p, figure { margin: 0; }
 svg { flex-shrink: 0; }
-::selection { background: #cfc6e7; color: #242633; }
+::selection { background: #c5e8ff; color: #172d4b; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .skip-link { position: fixed; top: 10px; left: 10px; z-index: 100; background: white; padding: 15px; }
 .skip-link:not(:focus) { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
