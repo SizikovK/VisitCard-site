@@ -6,17 +6,21 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  color: #203a38;
-  background: #f2f4ee;
-  --ink: #203a38;
-  --muted: #526863;
-  --surface: #dde5dd;
+  color: #eeede4;
+  background: #111b1b;
+  --ink: #eeede4;
+  --muted: #b1bdb7;
+  --surface: #1b312d;
+  --surface-raised: #233c35;
+  --panel-line: #6d857251;
+  --text-soft: #c0ccc0;
+  --gold: #d8c69d;
   --accent: #eac58a;
-  --line: #c6d1c7;
+  --line: #3b4a44;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 25px; }
-body { margin: 0; min-width: 320px; }
+html { scroll-behavior: smooth; scroll-padding-top: 25px; overscroll-behavior: none; }
+body { margin: 0; min-width: 320px; overscroll-behavior: none; display: flow-root; }
 a { color: inherit; text-underline-offset: 5px; }
 button, input { font: inherit; }
 button { cursor: pointer; }

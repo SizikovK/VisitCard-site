@@ -22,7 +22,7 @@ export const education = [
     id: 'university',
     name: 'СибГУТИ',
     period: '2024–2028',
-    subtitle: 'Информатика и вычислительная техника',
+    subtitle: 'Программное обеспечение вычислительной техники и автоматизированных систем',
     description: 'Получаю инженерную базу: изучаю алгоритмы, программирование и устройство приложений. Закрепляю знания в учебных и собственных проектах, параллельно развиваюсь в машинном обучении.',
     points: [
       'Участвую в учебных проектах и командных задачах: разбираюсь в требованиях, выбираю инструменты и собираю рабочие решения.',
@@ -45,8 +45,8 @@ export const education = [
 ]
 
 export const skillGroups = [
-  { id: 'ml', title: 'Машинное обучение', description: 'Решал задачи классификации, регрессии и сегментации.', tools: ['Python', 'NumPy', 'pandas', 'scikit-learn', 'TensorFlow', 'Hugging Face'] },
-  { id: 'llm', title: 'LLM и агентные системы', description: 'Соединяю языковые модели с документами, памятью диалога и внешними инструментами.', tools: ['LangChain', 'LangGraph', 'RAG', 'Chroma', 'Ollama', 'MCP'] },
-  { id: 'apps', title: 'Приложение вокруг модели', description: 'Создаю API, организую хранение данных и интегрирую AI-компоненты в сервис.', tools: ['FastAPI', 'SQLAlchemy', 'PostgreSQL', 'Redis', 'Vosk'] },
-  { id: 'tools', title: 'Разработка и окружение', description: 'Использую контроль версий, контейнеры и Linux в работе над проектами.', tools: ['Git', 'Docker', 'Linux'] },
+  { id: 'llm', title: 'LLM и NLP', description: 'RAG по документам, поиск контекста, память диалога и агенты с вызовом инструментов. Извлекаю структурированные данные из текста и PDF.', tools: ['LangChain', 'LangGraph', 'RAG', 'Chroma', 'Ollama'] },
+  { id: 'ml', title: 'Data Science и ML', description: 'Подготовка и анализ данных, обучение и оценка моделей. Решал задачи классификации, регрессии и сегментации, сравнивал модели и анализировал ошибки.', tools: ['Python', 'SQL', 'NumPy', 'pandas', 'scikit-learn', 'TensorFlow'] },
+  { id: 'apps', title: 'Интеграция моделей', description: 'Подключаю языковые модели к приложениям, создаю API и хранение данных. В командном проекте работаю с генерацией ответов и OCR.', tools: ['FastAPI', 'PostgreSQL', 'SQLAlchemy', 'Redis', 'Docker'] },
+  { id: 'tools', title: 'Инференс и окружение', description: 'Экспериментирую с квантованием и инференсом в llama.cpp: CPU / GPU, конфигурация оборудования и параметры запуска.', tools: ['llama.cpp', 'Ollama', 'Linux', 'Git'] },
 ]

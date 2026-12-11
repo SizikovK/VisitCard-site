@@ -13,8 +13,8 @@ export const contacts = [
   },
   {
     label: 'Email',
-    value: 'sizikovkonst42@gmail.com',
-    href: 'mailto:sizikovkonst42@gmail.com',
+    value: 'kostuananimation@mail.ru',
+    href: 'mailto:kostuananimation@mail.ru',
     ariaLabel: 'Написать Константину Сизикову по электронной почте',
   },
 ] as const

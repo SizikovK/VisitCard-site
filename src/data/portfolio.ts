@@ -2,7 +2,7 @@
 // Файлы размещайте в public/, пути указывайте без начального слеша.
 export const profile = {
   photo: 'images/portrait-enhanced.png' as string | null,
-  resume: null as string | null, // Например: 'documents/resume.pdf'
+  resume: 'documents/resume.pdf' as string | null,
 }
 export type Project = { name: string; category: string; description: string; summary?: string; stack: string[]; href?: string; featured?: boolean; visual?: 'rag' | 'data' | 'chat' | 'code' }
 export const projects: Project[] = [
